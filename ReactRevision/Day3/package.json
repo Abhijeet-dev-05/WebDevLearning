@@ -1,0 +1,21 @@
+{
+  "name": "day3",
+  "version": "1.0.0",
+  "description": "React Project",
+  "license": "ISC",
+  "author": "Abhijeet",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":"vite",
+    "build":"vite build"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "vite": "^8.0.3"
+  }
+}
